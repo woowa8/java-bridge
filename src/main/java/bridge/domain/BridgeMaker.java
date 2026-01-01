@@ -26,7 +26,7 @@ public class BridgeMaker {
             int n = bridgeNumberGenerator.generate();
 
             if(n == 0){
-                list.add("D");    // TODO : 요구사항을 잘 보자....
+                list.add("D");
             }
 
             if(n == 1){
